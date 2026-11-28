@@ -1,8 +1,8 @@
 # AccountsOS Agent Plugin
 
-AI-native accounting across **26 countries** for Claude Code, Claude Cowork, Grok Build and Cursor. Ask your live AccountsOS ledger about transactions, VAT, deadlines, expenses and invoices in plain English.
+AI-native accounting across **33 countries** for Claude Code, Claude Cowork, Grok Build and Cursor. Ask your live AccountsOS ledger about transactions, VAT, deadlines, expenses and invoices in plain English.
 
-The tax skills bundled in this plugin are **UK-only for now**, verified for the **2026/27 tax year**. The UK is the proof jurisdiction: HMRC MTD VAT filing is live with official receipts. The other 25 countries run as jurisdiction playbooks inside AccountsOS itself, reachable through the MCP tools below.
+The tax skills bundled in this plugin are **UK-only for now**, verified for the **2026/27 tax year**. The UK is the proof jurisdiction: HMRC MTD VAT filing is live with official receipts. The other 32 countries run as jurisdiction playbooks inside AccountsOS itself, reachable through the MCP tools below.
 
 One repo serves all three ecosystems: `.claude-plugin/plugin.json` (Claude), `.grok-plugin/plugin.json` (Grok Build) and `.cursor-plugin/plugin.json` (Cursor) describe the same skills, commands and MCP connector.
 
@@ -43,7 +43,7 @@ git clone https://github.com/thriveventurelabs/accountsos-agent-plugin.git
 
 ## Configure
 
-**Claude Code / Cowork** prompts for the key when you enable the plugin and stores it in your system keychain. Nothing to export.
+**Claude Code / Cowork** connects to the AccountsOS sign-in server (`https://accounts-os.com/api/mcp/plugin`). You sign in with your AccountsOS login the first time a tool needs your books, and no API key is stored on your machine. Disconnecting revokes access.
 
 **Cursor** prompts for it in the plugin's Configure panel.
 
@@ -124,9 +124,9 @@ Your AccountsOS data stays in your AccountsOS account (Supabase eu-west-2). The 
 
 ## Countries
 
-AccountsOS runs jurisdiction playbooks for 26 countries: GB, IE, AU, US, AE, BG, HK, TR, IM, GG, DE, DK, SG, NL, SE, IN, CH, CA, AT, NO, NZ, SI, PA, CY, MT, BE. Bookkeeping, invoicing, expenses, reporting and multi-currency work everywhere; the MCP tools in this plugin read and write whichever ledger your API key belongs to.
+AccountsOS runs jurisdiction playbooks for 33 countries: GB, IE, AU, US, AE, BG, HK, TR, IM, GG, DE, DK, SG, NL, SE, IN, CH, CA, AT, NO, NZ, SI, PA, CY, MT, BE. Bookkeeping, invoicing, expenses, reporting and multi-currency work everywhere; the MCP tools in this plugin read and write whichever ledger your API key belongs to.
 
-The **tax skills shipped in this plugin are GB-only**. They pin the agent to HMRC and Companies House rules for the 2026/27 tax year: corporation tax, VAT schemes, MTD, capital allowances, BADR, filing deadlines and penalties. The UK is the proof jurisdiction, with live HMRC MTD VAT filings returning official receipts. Filing coverage in the other 25 countries is a playbook in the product, not a skill in this plugin, so do not read the country count as universal filing support.
+The **tax skills shipped in this plugin are GB-only**. They pin the agent to HMRC and Companies House rules for the 2026/27 tax year: corporation tax, VAT schemes, MTD, capital allowances, BADR, filing deadlines and penalties. The UK is the proof jurisdiction, with live HMRC MTD VAT filings returning official receipts. Filing coverage in the other 32 countries is a playbook in the product, not a skill in this plugin, so do not read the country count as universal filing support.
 
 ---
 

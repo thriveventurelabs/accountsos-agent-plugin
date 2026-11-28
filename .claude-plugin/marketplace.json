@@ -9,7 +9,7 @@
     {
       "name": "accountsos",
       "source": "./",
-      "description": "AI-native accounting across 26 countries: ask your live ledger about transactions, VAT, deadlines, expenses and invoices in plain English. The bundled tax skills are UK-only for now. The UK is the proof jurisdiction with live HMRC MTD VAT filing, and the other 25 countries run as jurisdiction playbooks in the product.",
+      "description": "AI-native accounting across 33 countries: ask your live ledger about transactions, VAT, deadlines, expenses and invoices in plain English. The bundled tax skills are UK-only for now. The UK is the proof jurisdiction with live HMRC MTD VAT filing, and the other 32 countries run as jurisdiction playbooks in the product.",
       "category": "productivity",
       "homepage": "https://accounts-os.com",
       "keywords": [

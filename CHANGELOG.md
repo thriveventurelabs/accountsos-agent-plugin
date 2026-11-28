@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 - 2026-11-28
+
+- **Claude Code and Cowork now connect to the AccountsOS sign-in server instead of a local key.** `.claude-plugin/mcp.json` points at `https://accounts-os.com/api/mcp/plugin` over HTTP with OAuth sign-in, so no API key is kept on the user's machine and nothing runs locally. The `accountsos_api_key` user setting is gone. Grok Build and Cursor still use the API key through the root `.mcp.json`.
+- Descriptions now say 33 countries.
+
 ## 1.3.5 - 2026-09-18
 
 - **Corrected the HMRC mileage rate. The skill was teaching a rate that is a year out of date.** `expense-categories` stated "45p per mile for the first 10,000 business miles" and described the rates as "unchanged for years". gov.uk states **55p from 6 April 2026 (45p before 6 April 2026)**, 25p thereafter. AccountsOS's own tax data (`lib/tax/uk-tax-data.ts`) already had 55p; only the plugin copy was stale. Since the plugin's stated purpose is pinning the agent to verified UK figures, and it advertises the 2026/27 tax year, this was the plugin failing at the one job it exists to do.

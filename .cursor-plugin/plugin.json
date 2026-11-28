@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "AI-native accounting across 26 countries: ask your live ledger about transactions, VAT, deadlines, expenses and invoices in plain English. Bundled tax skills are UK-only for now.",
+  "description": "AI-native accounting across 33 countries: ask your live ledger about transactions, VAT, deadlines, expenses and invoices in plain English. Bundled tax skills are UK-only for now.",
   "author": {
     "name": "Thrive Venture Labs",
     "email": "hello@accounts-os.com"
